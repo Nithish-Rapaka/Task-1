@@ -1,0 +1,104 @@
+/* Navigation links */
+.Nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.Nav a:hover {
+    color: #ccc;
+    text-decoration: underline;
+}
+
+/* Navigation bar */
+.Nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 1rem 2rem;
+    color: white;
+}
+
+
+/* Main body layout */
+.body {
+    background-color: #f4f4f4;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    min-height: 40vh;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 768px) {
+    .body {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        align-items: center;
+    }
+
+    .content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .body img {
+        max-width: 100%;
+        height: auto;
+        flex-shrink: 0;
+    }
+}
+
+.body h2 {
+    font-size: 2rem;
+    color: #333;
+}
+
+.body p {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 600px;
+}
+
+.button {
+    background-color: blue;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: darkblue;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+}
+.footer a:hover {
+    text-decoration: none;
+    color:red;
+}
+
+.footer{
+    background-color: #333;
+    display:flex;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
